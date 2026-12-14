@@ -1,0 +1,23 @@
+[project]
+name = "gnews-server"
+version = "0.1.0"
+description = "MCP server for the GNews API"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx2>=2.18",
+    "mcp[cli]>=2.3.0",
+    "python-dotenv>=1.1",
+]
+
+[project.scripts]
+gnews-server = "gnews_server:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]

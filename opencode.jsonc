@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Local stdio MCP server launched from this project.
+  // GNEWS_API_KEY is read from .env (auto-loaded by the server) or from the
+  // environment OpenCode inherits.
+  "mcp": {
+    "servers": {
+      "gnews": {
+        "type": "local",
+        "command": ["uv", "run", "gnews-server"],
+        "cwd": "."
+      }
+    }
+  }
+}
